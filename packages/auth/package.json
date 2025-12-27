@@ -18,19 +18,19 @@
   },
   "dependencies": {
     "@acme/db": "workspace:*",
-    "@better-auth/expo": "catalog:",
+    "@better-auth/expo": "^1.4.0-beta.9",
     "@t3-oss/env-core": "^0.13.8",
-    "better-auth": "catalog:",
-    "zod": "catalog:"
+    "better-auth": "^1.4.0-beta.9",
+    "zod": "^4.1.12"
   },
   "devDependencies": {
     "@acme/eslint-config": "workspace:*",
     "@acme/prettier-config": "workspace:*",
     "@acme/tsconfig": "workspace:*",
-    "@better-auth/cli": "catalog:",
-    "eslint": "catalog:",
-    "prettier": "catalog:",
-    "typescript": "catalog:"
+    "@better-auth/cli": "^1.4.0-beta.9",
+    "eslint": "^9.38.0",
+    "prettier": "^3.6.2",
+    "typescript": "^5.9.3"
   },
   "prettier": "@acme/prettier-config"
 }

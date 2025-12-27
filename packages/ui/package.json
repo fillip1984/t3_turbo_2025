@@ -32,16 +32,12 @@
     "@acme/eslint-config": "workspace:*",
     "@acme/prettier-config": "workspace:*",
     "@acme/tsconfig": "workspace:*",
-    "@types/react": "catalog:react19",
-    "eslint": "catalog:",
-    "prettier": "catalog:",
-    "react": "catalog:react19",
-    "typescript": "catalog:",
-    "zod": "catalog:"
-  },
-  "peerDependencies": {
-    "react": "catalog:react19",
-    "zod": "catalog:"
+    "@types/react": "^19.1.0",
+    "eslint": "^9.38.0",
+    "prettier": "^3.6.2",
+    "react": "^19.1.4",
+    "typescript": "^5.9.3",
+    "zod": "^4.1.12"
   },
   "prettier": "@acme/prettier-config"
 }
